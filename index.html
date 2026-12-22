@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090a09" />
+    <meta name="description" content="Portfólio profissional DevInfra — desenvolvimento, infraestrutura e automação." />
+    <title>DevInfra — Portfólio</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="prompt" href="#home" aria-label="DevInfra início">
+          <span class="prompt-user">root@</span><span>devinfra</span><span class="prompt-path">:~$</span><span class="cursor" aria-hidden="true"></span>
+        </a>
+
+        <nav class="navigation" aria-label="Navegação principal">
+          <a class="nav-link is-active" href="#home">01.Home</a>
+          <span class="nav-link is-placeholder" aria-disabled="true" title="Seção em preparação">02.Sobre</span>
+          <span class="nav-link is-placeholder" aria-disabled="true" title="Seção em preparação">03.Projetos</span>
+          <span class="nav-link is-placeholder" aria-disabled="true" title="Seção em preparação">04.Contato</span>
+        </nav>
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </header>
+
+      <main id="home" class="hero">
+        <section class="identity" aria-label="Identidade DevInfra">
+          <h1 class="brand-name">Dev<span>Infra</span><i>_</i></h1>
+          <div class="brand-rule"><span></span></div>
+        </section>
+
+        <section class="terminal-wrap" aria-label="Terminal de apresentação">
+          <img class="pixel-guitar" src="/assets/images/pixel-guitar.svg" alt="Pequena guitarra em pixel art" />
+          <div class="terminal-window">
+            <div class="terminal-titlebar">
+              <div class="window-controls" aria-hidden="true"><span></span><span></span><span></span></div>
+              <span class="terminal-caption">root@devinfra: ~/profile</span>
+              <span class="terminal-mark" aria-hidden="true">▮▮▮</span>
+            </div>
+            <div class="terminal-body" aria-live="polite">
+              <div class="terminal-lines" id="terminal-lines"></div>
+              <div class="terminal-status"><span>$</span> ready for new challenges<span class="terminal-cursor">_</span></div>
+            </div>
+            <div class="terminal-footer" aria-label="Tecnologias e interesses">
+              <span class="footer-spacer"></span>
+              <span class="footer-icon" aria-label="Código"><img src="/assets/icons/code.svg" alt="" /></span>
+              <span class="footer-icon" aria-label="Infraestrutura"><img src="/assets/icons/server.svg" alt="" /></span>
+              <span class="footer-icon" aria-label="Linux"><img src="/assets/icons/linux.svg" alt="" /></span>
+              <span class="footer-icon" aria-label="GitHub — perfil não configurado"><img src="/assets/icons/github.svg" alt="" /></span>
+              <span class="footer-icon" aria-label="Música"><img src="/assets/icons/music.svg" alt="" /></span>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="bottom-bar">
+        <span><b>/</b> portfolio v1.0</span>
+        <span class="build-mark" aria-label="DevInfra">▰▰▰</span>
+      </footer>
+    </div>
+
+    <script type="module" src="/src/js/main.js"></script>
+  </body>
+</html>

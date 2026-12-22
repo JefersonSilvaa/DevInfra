@@ -1,0 +1,16 @@
+:root {
+  color-scheme: dark;
+  --color-bg: #090a09;
+  --color-panel: #0b0c0b;
+  --color-panel-top: #101110;
+  --color-line: #343735;
+  --color-line-soft: #242725;
+  --color-text: #e5e7e5;
+  --color-muted: #858b87;
+  --color-green: #35c77b;
+  --color-green-dim: #218b56;
+  --font-ui: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  --font-display: "Arial", "Helvetica Neue", sans-serif;
+  --site-width: 1440px;
+  --page-gutter: clamp(22px, 3.2vw, 48px);
+}
