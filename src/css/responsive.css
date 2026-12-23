@@ -1,26 +1,50 @@
-@media (max-width: 900px) {
-  .hero { grid-template-columns: 1fr; gap: 64px; padding: 90px 24px 100px; }
+@media (max-width: 1023px) {
+  .hero { grid-template-columns: 1fr; align-content: center; gap: 112px; padding-top: 72px; padding-bottom: 88px; }
   .identity { text-align: center; }
   .brand-name { font-size: clamp(54px, 11vw, 82px); }
   .brand-rule { max-width: 420px; margin: 18px auto 0; }
+  .intro-text { margin-inline: auto; }
+  .triad { margin-inline: auto; text-align: left; }
+  .identity .actions { justify-content: center; }
   .terminal-wrap { width: min(100%, 620px); margin: 0 auto; }
+
+  .areas { grid-template: none; row-gap: var(--box-gap); }
+  .area { grid-row: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: auto auto 1fr; gap: 28px var(--column-gap); }
+  .area:not(:last-child)::after { top: 100%; left: 36px; width: 1px; height: calc(var(--box-gap) + 1px); }
+  .area-header { grid-column: 1 / -1; }
+  .area-block--practices { grid-row: span 2; }
+
+
+  .project--with-image { grid-template-columns: 1fr; }
+}
+/* Fluxos na vertical quando três etapas não cabem lado a lado. */
+@media (max-width: 760px) {
+  .flow-steps { grid-template-columns: 1fr; row-gap: 40px; }
+  .flow-step + .flow-step::before { top: auto; right: auto; bottom: calc(100% + 14px); left: 26px; width: 2px; height: 20px; }
+  .flow-step + .flow-step::after { top: auto; right: auto; bottom: calc(100% + 7px); left: 21px; border-width: 9px 6px 0; border-color: var(--color-green) transparent transparent; }
 }
 @media (max-width: 620px) {
-  body { padding: 0; }
+  :root { --page-margin: 0px; --header-height: 60px; --footer-height: 58px; --box-gap: 28px; }
   .site-shell { min-height: 100svh; border: 0; border-radius: 0; padding: 0 20px; }
-  .topbar { min-height: 60px; }
-  .prompt { font-size: 12px; }
-  .menu-toggle { display: flex; flex-direction: column; gap: 5px; padding: 9px; border: 1px solid var(--color-line); background: transparent; }
+  .menu-toggle { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; width: 44px; height: 40px; padding: 0; border: 1px solid var(--color-line); background: transparent; cursor: pointer; }
   .menu-toggle span { width: 17px; height: 1px; background: var(--color-text); }
-  .navigation { position: absolute; z-index: 5; top: 60px; right: 20px; display: none; flex-direction: column; align-items: flex-start; gap: 0; min-width: 150px; padding: 7px 14px; border: 1px solid var(--color-line); background: #0d0f0d; }
+  .navigation { position: absolute; z-index: 5; top: 100%; right: 0; display: none; flex-direction: column; align-items: flex-start; gap: 0; min-width: 170px; padding: 7px 16px; border: 1px solid var(--color-line); background: #0d0f0d; }
   .navigation.is-open { display: flex; }
-  .nav-link { width: 100%; padding: 11px 0; }
-  .hero { gap: 58px; padding: 90px 2px 100px; }
+  .nav-link { width: 100%; padding: 13px 0; font-size: 14px; }
+  .hero { padding: 64px 0 72px; }
   .brand-name { font-size: clamp(44px, 12vw, 66px); }
-  .terminal-body { min-height: 255px; padding: 18px 12px 14px; font-size: 10px; }
-  .terminal-titlebar { height: 34px; }
-  .pixel-guitar { top: -48px; right: 10px; width: 56px; height: 56px; }
-  .bottom-bar { min-height: 58px; font-size: 11px; }
+  .terminal-body { min-height: 255px; padding: 18px 12px 14px; font-size: 12px; }
+  .pixel-guitar { right: 16px; }
+
+  .page { padding: 0 0 72px; }
+  .area, .flow { padding: 22px 18px 24px; }
+  .page-header { margin-bottom: 44px; }
+  .section { margin-top: 68px; }
+  .area { grid-template-columns: 1fr; grid-template-rows: none; }
+  .area-block--practices { grid-row: auto; }
+  .extras { grid-template-columns: 1fr; gap: 36px; }
+  .contact { grid-template-columns: 1fr auto; gap: 6px 16px; }
+  .contact-label { grid-column: 1 / -1; font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }

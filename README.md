@@ -1,6 +1,8 @@
 # DevInfra Portfolio
 
-Portfólio pessoal que reúne desenvolvimento, infraestrutura e automação em uma identidade profissional integrada.
+Portfólio pessoal que reúne desenvolvimento, automação e infraestrutura em uma identidade profissional integrada.
+
+Site: https://jefersonsilvaa.github.io/DevInfra/
 
 ## Requisitos
 
@@ -14,8 +16,6 @@ npm install
 npm run dev
 ```
 
-Abra o endereço local informado pelo Vite no terminal.
-
 ## Validar a versão de produção
 
 ```bash
@@ -25,33 +25,24 @@ npm run preview
 
 ## Estrutura
 
-- `public/assets/`: ícones, imagens e recursos estáticos.
-- `src/css/`: variáveis, layout, componentes e responsividade.
-- `src/js/`: terminal, navegação e interações.
-- `src/data/`: conteúdo do perfil separado da apresentação.
-- `.github/workflows/`: publicação automática no GitHub Pages.
+- `index.html`: página única com as seções Home, Sobre, Projetos e Contato.
+- `404.html`: exibida em endereços inexistentes.
+- `src/data/`: conteúdo do site, separado da apresentação.
+- `src/templates/`: componentes que geram HTML durante o build. No HTML, `<!-- @nome -->` marca onde cada um entra.
+- `src/css/`: variáveis, base, layout, componentes, páginas e responsividade, carregados nessa ordem.
+- `src/js/`: comportamento no navegador (menu móvel, destaque da seção visível e aparição suave).
+- `public/assets/`: ícones, imagens e fonte.
+
+## Atualizar o conteúdo
+
+- **Nome, função, contatos e terminal:** `src/data/profile.js`. Campos vazios não aparecem no site.
+- **Competências e exemplos de integração:** `src/data/skills.js`. Só os estados `confirmed` e `used` são exibidos.
+- **Projetos:** copie o modelo comentado em `src/data/projects.js`. O projeto aparece sozinho na página. Imagens ficam em `public/assets/images/projects/<slug>/`, uma pasta por projeto. O build avisa se faltar um campo ou uma imagem.
+- **Título, descrição e endereço público:** `src/data/site.js`.
+- **Seção nova:** crie em `index.html` com um `id` e `data-section`, e registre em `src/data/navigation.js`.
 
 ## Publicação
 
-O workflow em `.github/workflows/deploy.yml` compila e publica o site quando há push na branch `main`. No repositório, configure **Settings → Pages → Source → GitHub Actions**.
+O workflow em `.github/workflows/deploy.yml` compila e publica o site a cada push na branch `main`. No repositório, **Settings → Pages → Source** deve estar em **GitHub Actions**.
 
-Antes de publicar, revise o conteúdo do terminal e substitua os links genéricos pelos seus endereços reais.
-
-## Estrutura técnica
-
-- `src/css/variables.css`: paleta, tipografia e dimensões compartilhadas.
-- `src/css/layout.css`: estrutura principal da página.
-- `src/css/components.css`: terminal, navegação e componentes visuais.
-- `src/css/responsive.css`: adaptações para tablets e celulares.
-- `src/js/terminal.js`: renderização dos dados do terminal.
-- `src/js/navigation.js`: comportamento do menu móvel.
-- `src/js/interactions.js`: estados ativos da navegação.
-- `src/data/profile.js`: dados confirmados apresentados no perfil.
-- `src/data/skills.js`: competências separadas por área e estado.
-- `src/data/projects.js`: estrutura preparada para projetos futuros.
-
-## GitHub Pages
-
-A configuração `base` em `vite.config.js` usa `/` no ambiente local e o nome do repositório nos builds de GitHub Actions. Isso permite publicar em um repositório de projeto sem configurar o nome manualmente.
-
-No repositório, habilite **Settings → Pages → Source → GitHub Actions** e mantenha a branch principal configurada como `main`.
+A `base` em `vite.config.js` é `/` no ambiente local e o nome do repositório no GitHub Actions.

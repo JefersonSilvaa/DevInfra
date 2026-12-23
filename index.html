@@ -3,63 +3,75 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#090a09" />
-    <meta name="description" content="Portfólio profissional DevInfra — desenvolvimento, infraestrutura e automação." />
-    <title>DevInfra — Portfólio</title>
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- @head -->
+    <link rel="stylesheet" href="/src/css/main.css" />
   </head>
   <body>
     <div class="site-shell">
-      <header class="topbar">
-        <a class="prompt" href="#home" aria-label="DevInfra início">
-          <span class="prompt-user">root@</span><span>devinfra</span><span class="prompt-path">:~$</span><span class="cursor" aria-hidden="true"></span>
-        </a>
+      <!-- @header -->
 
-        <nav class="navigation" aria-label="Navegação principal">
-          <a class="nav-link is-active" href="#home">01.Home</a>
-          <span class="nav-link is-placeholder" aria-disabled="true" title="Seção em preparação">02.Sobre</span>
-          <span class="nav-link is-placeholder" aria-disabled="true" title="Seção em preparação">03.Projetos</span>
-          <span class="nav-link is-placeholder" aria-disabled="true" title="Seção em preparação">04.Contato</span>
-        </nav>
-        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
-          <span></span><span></span>
-        </button>
-      </header>
+      <main id="conteudo">
+        <div class="hero" id="home" data-section>
+          <section class="identity" aria-label="Apresentação">
+            <!-- @name -->
+            <h1 class="brand-name">Dev<span>Infra</span><i aria-hidden="true">_</i></h1>
+            <div class="brand-rule"><span></span></div>
+            <!-- @introduction -->
+          </section>
 
-      <main id="home" class="hero">
-        <section class="identity" aria-label="Identidade DevInfra">
-          <h1 class="brand-name">Dev<span>Infra</span><i>_</i></h1>
-          <div class="brand-rule"><span></span></div>
+          <section class="terminal-wrap" aria-label="Resumo das competências">
+            <img class="pixel-guitar" src="/assets/images/pixel-guitar.svg" alt="Guitarra em pixel art" width="40" height="76" />
+            <!-- @terminal -->
+          </section>
+        </div>
+
+        <section class="page" id="sobre" aria-labelledby="titulo-sobre" data-section>
+          <p class="page-path" aria-hidden="true">~/sobre</p>
+          <header class="page-header">
+            <h2 class="page-title" id="titulo-sobre">Desenvolvimento, automação e infraestrutura trabalhando juntos</h2>
+            <p class="page-lead">Uma aplicação precisa ser construída, conectada a outros sistemas e mantida no ar. Eu atuo nas três etapas.</p>
+          </header>
+
+          <!-- @areas -->
+
+          <section class="section" aria-labelledby="integracao">
+            <h3 class="section-title" id="integracao">Como tudo se conecta</h3>
+            <p class="section-lead">A automação é a ponte entre o código e a infraestrutura.</p>
+            <div class="flows">
+              <!-- @flows -->
+            </div>
+          </section>
+
+          <section class="section" aria-labelledby="complementares">
+            <h3 class="section-title" id="complementares">Também faz parte do trabalho</h3>
+            <div class="extras">
+              <!-- @extras -->
+            </div>
+          </section>
         </section>
 
-        <section class="terminal-wrap" aria-label="Terminal de apresentação">
-          <img class="pixel-guitar" src="/assets/images/pixel-guitar.svg" alt="Pequena guitarra em pixel art" />
-          <div class="terminal-window">
-            <div class="terminal-titlebar">
-              <div class="window-controls" aria-hidden="true"><span></span><span></span><span></span></div>
-              <span class="terminal-caption">root@devinfra: ~/profile</span>
-              <span class="terminal-mark" aria-hidden="true">▮▮▮</span>
-            </div>
-            <div class="terminal-body" aria-live="polite">
-              <div class="terminal-lines" id="terminal-lines"></div>
-              <div class="terminal-status"><span>$</span> ready for new challenges<span class="terminal-cursor">_</span></div>
-            </div>
-            <div class="terminal-footer" aria-label="Tecnologias e interesses">
-              <span class="footer-spacer"></span>
-              <span class="footer-icon" aria-label="Código"><img src="/assets/icons/code.svg" alt="" /></span>
-              <span class="footer-icon" aria-label="Infraestrutura"><img src="/assets/icons/server.svg" alt="" /></span>
-              <span class="footer-icon" aria-label="Linux"><img src="/assets/icons/linux.svg" alt="" /></span>
-              <span class="footer-icon" aria-label="GitHub — perfil não configurado"><img src="/assets/icons/github.svg" alt="" /></span>
-              <span class="footer-icon" aria-label="Música"><img src="/assets/icons/music.svg" alt="" /></span>
-            </div>
-          </div>
+        <section class="page" id="projetos" aria-labelledby="titulo-projetos" data-section>
+          <p class="page-path" aria-hidden="true">~/projetos</p>
+          <header class="page-header">
+            <h2 class="page-title" id="titulo-projetos">Projetos</h2>
+            <p class="page-lead">O que estou construindo, com objetivo, tecnologias e situação atual.</p>
+          </header>
+
+          <!-- @projects -->
+        </section>
+
+        <section class="page" id="contato" aria-labelledby="titulo-contato" data-section>
+          <p class="page-path" aria-hidden="true">~/contato</p>
+          <header class="page-header">
+            <h2 class="page-title" id="titulo-contato">Contato</h2>
+            <p class="page-lead">Para conversar sobre um projeto ou uma oportunidade, fale comigo por aqui.</p>
+          </header>
+
+          <!-- @contacts -->
         </section>
       </main>
 
-      <footer class="bottom-bar">
-        <span><b>/</b> portfolio v1.0</span>
-        <span class="build-mark" aria-label="DevInfra">▰▰▰</span>
-      </footer>
+      <!-- @footer -->
     </div>
 
     <script type="module" src="/src/js/main.js"></script>
