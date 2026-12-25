@@ -22,10 +22,10 @@ export const skills = Object.freeze([
     "Programação orientada a objetos"
   ]),
   ...list("dev", "tool", confirmed, [
-    "JavaScript", "TypeScript", "HTML", "CSS", "Git", "GitHub", "VS Code", "Visual Studio"
+    "JavaScript", "HTML", "CSS", "Git", "GitHub", "VS Code", "Visual Studio"
   ]),
   ...list("dev", "tool", used, [
-    "React", "Tailwind", "Bootstrap", "Node.js", "Docker", "APIs REST", "Figma"
+    "Tailwind", "Bootstrap", "Node.js", "Docker", "Figma"
   ]),
 
   ...list("automation", "practice", confirmed, [
@@ -45,7 +45,6 @@ export const skills = Object.freeze([
     "Configuração de roteadores",
     "Monitoramento de redes",
     "Endereçamento IPv4 e IPv6",
-    "Subnetting",
     "Usuários, grupos e permissões",
     "Análise de logs"
   ]),
@@ -53,7 +52,7 @@ export const skills = Object.freeze([
   ...list("infra", "practice", pending, ["Instalação e configuração de Windows Server"]),
   ...list("infra", "tool", confirmed, ["Linux", "MikroTik", "VirtualBox", "RDP"]),
   ...list("infra", "tool", used, [
-    "Windows Server", "Active Directory", "DNS e DHCP", "SSH", "pfSense", "Zabbix", "Grafana"
+    "Windows Server", "Active Directory", "DNS e DHCP", "SSH"
   ]),
 
   ...list("support", "practice", confirmed, [
